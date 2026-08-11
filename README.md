@@ -1,3 +1,5 @@
+
+
 # modern_dialer
 
 Dialer, Phone, Call Block & Contacts.
@@ -14,3 +16,11 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter, view our
 [online documentation](https://flutter.dev/docs), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+
+## Running the App
+
+To run the application locally, execute the following command from the project root directory:
+
+```bash
+flutter run
+```
